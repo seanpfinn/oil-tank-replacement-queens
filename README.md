@@ -6,7 +6,7 @@
 
 A single-file concept homepage for **oiltankreplacementqueens.com**, the website of Domino's Oil Tank Service, a family-owned oil tank replacement company at 34-36 56th St, Woodside, NY 11377, serving all of Queens since 1980 ((718) 989-2105, every day 7 AM–9 PM, emergencies 24/7).
 
-**Live preview:** {{URL}}
+**Live preview:** https://oil-tank-replacement-queens.vercel.app
 
 ## Concept
 
@@ -71,8 +71,8 @@ A single-file concept homepage for **oiltankreplacementqueens.com**, the website
 
 ## Social preview & metadata
 
-- Live URL: {{URL}}
-- `og:url` and the canonical point at the preview deploy, so Facebook and LinkedIn don't re-scrape the old site. **At launch, find-and-replace `{{URL}}` with `https://oiltankreplacementqueens.com`** in `index.html`.
+- Live URL: https://oil-tank-replacement-queens.vercel.app
+- `og:url` and the canonical point at the preview deploy, so Facebook and LinkedIn don't re-scrape the old site. **At launch, find-and-replace `https://oil-tank-replacement-queens.vercel.app` with `https://oiltankreplacementqueens.com`** in `index.html`.
 - `og:image` (1200×630 JPEG) and `og:video` (mp4) with full dimensions and alt text; Twitter `summary_large_image`.
 - JSON-LD `@graph`: `WebSite`, `WebPage`, `ImageObject`, `VideoObject`, `HVACBusiness` (address, geo, hours, map, 41 neighborhoods in `areaServed`, an offer catalog with the three starting prices) and `FAQPage`. No self-serving rating or review markup.
 - The OG video is built from the work order set piece rather than the hero photo, because the photos couldn't be downloaded into the build environment. Re-cut it with the crew photo once the originals are in hand.
