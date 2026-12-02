@@ -44,7 +44,7 @@ A single-file concept homepage for **oiltankreplacementqueens.com**, the website
 ## Spacing, type, accessibility & performance
 
 - Spacing tokens 8/12/16/24/32/48/64px and one fluid section padding, `clamp(64px,9vw,112px)`; `--lh-body:1.65`, `--lh-tight:1.06`, `--track-label:.12em`; `text-wrap: balance` on headings, `pretty` on paragraphs.
-- **Type:** Zilla Slab 700 for display with a Zilla Slab 600 italic accent (a sturdy, low-contrast slab that suits a trade business and holds up on navy), Inter 400–800 for body and UI (the live site's own font). No hairline faces. Minimums: 16px body on phones, 13px eyebrows, 12px micro-labels.
+- **Type:** Archivo ExtraBold, semi-expanded (112.5% width), for all headings, prices and the stamp, with a matching ExtraBold italic accent. It's a sturdy grotesque with open counters that reads like truck lettering and holds up on navy. Inter 400–800 for body and UI (the live site's own font). No serifs and no hairline faces. Minimums: 16px body on phones, 13px eyebrows, 12px micro-labels.
 - **Color:** yellow is a fill only with ink text on it (11:1); text blue `#0A6A93` (6:1 on white); rust `#9A3F1C` for the stamp; muted gray `#5A616B` passes 4.5:1 on both paper tones.
 - **axe-core (WCAG 2.2 AA + best practice): 0 violations at 1440 and 390.** No target under 24px, keyboard checks on skip link, tabs, menu and tank selector.
 - **Load sequence:** header slides down → headline lines rise from padded masks → lede, CTAs and chips fade up → photo springs in → work order lands → six rows tick off and the gauge rises → stamp → tab bar rises last. Gated on `load` + `document.fonts.ready` + 250ms with a 4s fallback; reduced motion shows the finished ticket at once; without JS everything is visible.
@@ -76,3 +76,7 @@ A single-file concept homepage for **oiltankreplacementqueens.com**, the website
 - `og:image` (1200×630 JPEG) and `og:video` (mp4) with full dimensions and alt text; Twitter `summary_large_image`.
 - JSON-LD `@graph`: `WebSite`, `WebPage`, `ImageObject`, `VideoObject`, `HVACBusiness` (address, geo, hours, map, 41 neighborhoods in `areaServed`, an offer catalog with the three starting prices) and `FAQPage`. No self-serving rating or review markup.
 - The OG video is built from the work order set piece rather than the hero photo, because the photos couldn't be downloaded into the build environment. Re-cut it with the crew photo once the originals are in hand.
+
+## Pass: Dec 2 — sans headings
+
+- Headings moved from Zilla Slab to **Archivo 800 semi-expanded** (italic 800 for the accent). The hero headline is sized to fit its column on one line per row at every width (`min()` against the viewport on tablets and phones), so it never clips. OG video and preview GIF re-cut to match. axe-core still reports 0 violations at 1440 and 390; no horizontal overflow at 1440, 390 or 360.
